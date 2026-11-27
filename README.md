@@ -33,12 +33,16 @@ Breaking a marked block or making a block on a marked cell redraws the tile norm
 1. Get your own **headered** `Solomon's Key (USA).nes` (iNES, 65,552 bytes). This repo doesn't provide one.
 2. Download [`patch/Solomons_Key_Secret_Hints.ips`](patch/Solomons_Key_Secret_Hints.ips).
 3. Apply it with [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/) (in your browser), [Flips](https://github.com/Alcaro/Flips) or Lunar IPS. Patch a copy, not your only ROM.
-4. Optionally check the result against the CRC32 below.
+4. Optionally check your ROM and the result against the hashes below.
 5. Play in any NES emulator (Mesen, FCEUX, Nestopia, RetroArch) or on a flash cart. On the title screen, enter the Konami code (see [Turning it on](#turning-it-on)) and press Start.
 
-| | CRC32 (without header) |
-|---|---|
-| Patched PRG+CHR | `944491BA` |
+The clean ROM is the No-Intro `Solomon's Key (USA).nes` (headered, 65,552 bytes):
+
+| | CRC32 | MD5 |
+|---|---|---|
+| Clean ROM, whole file (with header) | `B7A00D99` | `aa9723abe1852fae86ba7b2a097439ea` |
+| Clean ROM, PRG+CHR (without header) | `40684E95` | `fbbf30b1260fc9f0b837e52fe3d6ae12` |
+| Patched PRG+CHR (without header) | `944491BA` | |
 
 ## Building from source
 
